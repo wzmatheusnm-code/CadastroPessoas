@@ -3,11 +3,15 @@
   "WorkspaceRootPath": "D:\\1 MDS-N\\P.A\\git\\CadastroPessoas\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{6F50FAEC-7884-4345-B982-03B2A6CA744A}|CadastroPessoas.csproj|d:\\1 mds-n\\p.a\\git\\cadastropessoas\\funcionario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F50FAEC-7884-4345-B982-03B2A6CA744A}|CadastroPessoas.csproj|solutionrelative:funcionario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{6F50FAEC-7884-4345-B982-03B2A6CA744A}|CadastroPessoas.csproj|d:\\1 mds-n\\p.a\\git\\cadastropessoas\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6F50FAEC-7884-4345-B982-03B2A6CA744A}|CadastroPessoas.csproj|solutionrelative:cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6F50FAEC-7884-4345-B982-03B2A6CA744A}|CadastroPessoas.csproj|d:\\1 mds-n\\p.a\\git\\cadastropessoas\\pessoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{6F50FAEC-7884-4345-B982-03B2A6CA744A}|CadastroPessoas.csproj|D:\\1 MDS-N\\P.A\\git\\CadastroPessoas\\pessoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6F50FAEC-7884-4345-B982-03B2A6CA744A}|CadastroPessoas.csproj|solutionrelative:pessoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -27,19 +31,32 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Funcionario.cs",
+              "DocumentMoniker": "D:\\1 MDS-N\\P.A\\git\\CadastroPessoas\\Funcionario.cs",
+              "RelativeDocumentMoniker": "Funcionario.cs",
+              "ToolTip": "D:\\1 MDS-N\\P.A\\git\\CadastroPessoas\\Funcionario.cs",
+              "RelativeToolTip": "Funcionario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T19:24:05.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Cliente.cs",
               "DocumentMoniker": "D:\\1 MDS-N\\P.A\\git\\CadastroPessoas\\Cliente.cs",
               "RelativeDocumentMoniker": "Cliente.cs",
               "ToolTip": "D:\\1 MDS-N\\P.A\\git\\CadastroPessoas\\Cliente.cs",
               "RelativeToolTip": "Cliente.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-24T19:21:27.147Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Pessoa.cs",
               "DocumentMoniker": "D:\\1 MDS-N\\P.A\\git\\CadastroPessoas\\Pessoa.cs",
               "RelativeDocumentMoniker": "Pessoa.cs",
@@ -47,12 +64,11 @@
               "RelativeToolTip": "Pessoa.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-24T19:18:15.763Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-24T19:18:15.763Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\1 MDS-N\\P.A\\git\\CadastroPessoas\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
