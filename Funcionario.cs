@@ -15,6 +15,15 @@ namespace CadastroPessoas
             return Salario * 0.10m;
         }
 
+
+        public Funcionario(string nome, int idade, decimal salario)
+            : base(nome, idade)
+        {
+
+            Salario = salario;
+
+        }
+
         public void ExibirDadosFuncionario()
         {
             Console.WriteLine("Salário: " + Salario);
