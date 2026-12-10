@@ -31,6 +31,11 @@ namespace CadastroPessoas
             Console.WriteLine("=== GERENTE ===");
             gerente.ExibirDadosGerente();
 
+            // Propriedade automática
+            Console.WriteLine();
+            cliente.CodigoCliente = "CLI-002";
+            Console.WriteLine("Código do cliente: " + cliente.CodigoCliente);
+
             Console.ReadKey();
         }
     }
