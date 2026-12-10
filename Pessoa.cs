@@ -1,28 +1,43 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace CadastroPessoas
 {
     public abstract class Pessoa
     {
-        public string Nome;
-        public int Idade;
+        private string nome;
+
+        public string GetNome()
+        {
+            return nome;
+        }
+
+        public void SetNome(string novoNome)
+        {
+            nome = novoNome;
+        }
+
+        private int idade;
+
+        public int GetIdade()
+        {
+            return idade;
+        }
+
+        public void SetIdade(int novaIdade)
+        {
+            idade = novaIdade;
+        }
 
         public Pessoa(string nome, int idade)
         {
-
-            Nome = nome;
-            Idade = idade;
-
+            SetNome(nome);
+            SetIdade(idade);
         }
 
         public void Apresentar()
         {
-            Console.WriteLine("Nome: " + Nome);
-            Console.WriteLine("Idade: " + Idade);
+            Console.WriteLine("Nome: " + GetNome());
+            Console.WriteLine("Idade: " + GetIdade());
         }
     }
 }

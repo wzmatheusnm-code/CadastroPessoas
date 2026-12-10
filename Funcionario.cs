@@ -1,8 +1,4 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace CadastroPessoas
 {
@@ -10,25 +6,17 @@ namespace CadastroPessoas
     {
         public decimal Salario;
 
-        public decimal CalcularBonus()
-        {
-            return Salario * 0.10m;
-        }
-
-
         public Funcionario(string nome, int idade, decimal salario)
             : base(nome, idade)
         {
-
             Salario = salario;
-
         }
 
         public void ExibirDadosFuncionario()
         {
+            Console.WriteLine("Nome: " + GetNome());
+            Console.WriteLine("Idade: " + GetIdade());
             Console.WriteLine("Salário: " + Salario);
-            Console.WriteLine("Bónus: " + CalcularBonus());
-            Apresentar();
         }
     }
 }

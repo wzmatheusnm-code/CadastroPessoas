@@ -1,8 +1,4 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace CadastroPessoas
 {
@@ -10,19 +6,17 @@ namespace CadastroPessoas
     {
         public string CodigoCliente;
 
-
         public Cliente(string nome, int idade, string codigoCliente)
             : base(nome, idade)
         {
-
             CodigoCliente = codigoCliente;
-
         }
 
         public void ExibirDadosCliente()
         {
-            Console.WriteLine("Código do cliente: " + CodigoCliente);
-            Apresentar();
+            Console.WriteLine("Nome: " + GetNome());
+            Console.WriteLine("Idade: " + GetIdade());
+            Console.WriteLine("Código: " + CodigoCliente);
         }
     }
 }
