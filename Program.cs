@@ -49,6 +49,11 @@ namespace CadastroPessoas
             cliente.Apresentar();
             cliente.Apresentar(true);
 
+            // Sobrecarga de construtor: duas formas de criar Cliente
+            Console.WriteLine();
+            Cliente clienteSemCodigo = new Cliente("Bruno Lima", 31);
+            clienteSemCodigo.Apresentar();
+
             // Sobrescrita: referências do tipo Pessoa
             Pessoa pessoaCliente = cliente;
             Pessoa pessoaFuncionario = funcionario;
