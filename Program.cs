@@ -36,6 +36,14 @@ namespace CadastroPessoas
             cliente.CodigoCliente = "CLI-002";
             Console.WriteLine("Código do cliente: " + cliente.CodigoCliente);
 
+            // Propriedade completa: atribuir e ler idade
+            cliente.Idade = 29;
+            Console.WriteLine("Idade do cliente: " + cliente.Idade);
+
+            // Validação: idade negativa é ignorada
+            cliente.Idade = -2;
+            Console.WriteLine("Idade após tentar -2: " + cliente.Idade);
+
             Console.ReadKey();
         }
     }

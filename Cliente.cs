@@ -15,7 +15,7 @@ namespace CadastroPessoas
         public void ExibirDadosCliente()
         {
             Console.WriteLine("Nome: " + GetNome());
-            Console.WriteLine("Idade: " + GetIdade());
+            Console.WriteLine("Idade: " + Idade);
             Console.WriteLine("Código: " + CodigoCliente);
         }
     }

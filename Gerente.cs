@@ -15,7 +15,7 @@ namespace CadastroPessoas
         public void ExibirDadosGerente()
         {
             Console.WriteLine("Nome: " + GetNome());
-            Console.WriteLine("Idade: " + GetIdade());
+            Console.WriteLine("Idade: " + Idade);
             Console.WriteLine("Salário: " + Salario);
             Console.WriteLine("Departamento: " + Departamento);
         }
