@@ -54,17 +54,19 @@ namespace CadastroPessoas
             Cliente clienteSemCodigo = new Cliente("Bruno Lima", 31);
             clienteSemCodigo.Apresentar();
 
-            // Sobrescrita: referências do tipo Pessoa
-            Pessoa pessoaCliente = cliente;
-            Pessoa pessoaFuncionario = funcionario;
-            Pessoa pessoaGerente = gerente;
+            // Sobrescrita: cada tipo concreto apresenta seus próprios dados
+            Pessoa[] pessoas = new Pessoa[]
+            {
+                cliente,
+                funcionario,
+                gerente
+            };
 
-            Console.WriteLine();
-            pessoaCliente.Apresentar();
-            Console.WriteLine();
-            pessoaFuncionario.Apresentar();
-            Console.WriteLine();
-            pessoaGerente.Apresentar();
+            foreach (Pessoa pessoa in pessoas)
+            {
+                Console.WriteLine();
+                pessoa.Apresentar();
+            }
 
             Console.ReadKey();
         }
