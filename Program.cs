@@ -44,6 +44,11 @@ namespace CadastroPessoas
             cliente.Idade = -2;
             Console.WriteLine("Idade após tentar -2: " + cliente.Idade);
 
+            // Sobrecarga: mesmo método, argumentos diferentes
+            Console.WriteLine();
+            cliente.Apresentar();
+            cliente.Apresentar(true);
+
             Console.ReadKey();
         }
     }
