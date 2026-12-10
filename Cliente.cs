@@ -18,5 +18,12 @@ namespace CadastroPessoas
             Console.WriteLine("Idade: " + Idade);
             Console.WriteLine("Código: " + CodigoCliente);
         }
+
+        public override void Apresentar()
+        {
+            Console.WriteLine("Cliente: " + GetNome());
+            Console.WriteLine("Idade: " + Idade);
+            Console.WriteLine("Código: " + CodigoCliente);
+        }
     }
 }

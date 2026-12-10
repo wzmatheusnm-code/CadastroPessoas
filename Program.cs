@@ -49,6 +49,18 @@ namespace CadastroPessoas
             cliente.Apresentar();
             cliente.Apresentar(true);
 
+            // Sobrescrita: referências do tipo Pessoa
+            Pessoa pessoaCliente = cliente;
+            Pessoa pessoaFuncionario = funcionario;
+            Pessoa pessoaGerente = gerente;
+
+            Console.WriteLine();
+            pessoaCliente.Apresentar();
+            Console.WriteLine();
+            pessoaFuncionario.Apresentar();
+            Console.WriteLine();
+            pessoaGerente.Apresentar();
+
             Console.ReadKey();
         }
     }
